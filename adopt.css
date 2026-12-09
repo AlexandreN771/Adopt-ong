@@ -288,17 +288,28 @@ footer{
     display: flex;
     align-self: last baseline;
 }
-@media (max-width:768px){
+@media (max-width: 768px){
+.navprincipal{
+    gap: 0.8rem;
+    padding-bottom: 0.5rem;
+}
+.navprincipal ul{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   flex-wrap: wrap;
+}
+.navprincipal button,
+.navprincipal a{
+ display: flex;
+ align-self: center;
+ margin-left: 0.4rem;
+}
 .candidatos{
     padding-right:0.5em;
 }
 .doacoes h1 ,
 .doacoes h3{
     padding-right: 0.3rem;
-}
-.navprincipal button, 
-.navprincipal a{
-  margin-left: 0.4rem;
 }
 .hero button ,
 .hero a{
@@ -307,11 +318,8 @@ footer{
     margin-top: 5rem;
 }
 .politicas a{
- display: flex;
- flex-direction: row;
-}
-}
-@media (max-width: 720px){
+  display: flex;
+  flex-direction: row;}
  .rodape{
     flex-direction: column;
     align-items: flex-start;
@@ -323,11 +331,37 @@ footer{
  .redes a {
     margin-top: 5rem;
  }
- .hero {
+ .hero{
     flex-direction: column;
+    padding-bottom: 0.5rem;
  }
  .imgherosection img {
     object-fit: cover;
     max-width:100%;
  }
+ .categorias{
+    margin:0;
+    padding: 0;
  }
+ .cards{
+    margin: 0;
+    padding: 0;
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+    max-width: 100%;
+    object-fit: cover;
+}
+ .card p{
+   max-width: 100%;
+ }
+ .cards img{
+    object-fit: cover;
+    max-width: 100%;
+
+ }
+}
+@media (max-width:520px){
+ .navprincipal{
+    display: grid;
+ }
+}
