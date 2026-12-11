@@ -3,8 +3,7 @@
     --cor-primaria: #121358;
     --cor-secundaria: #FFC94D;
     --cor-terciaria: #FA6781;
-    --cor-quartenaria: #B1C1C0;
-    --cor-quintaria: #fa66cb;
+    --cor-quartenaria: #fa66cb;
     --font-principal: "Montserrat", sans-serif;
     --font-secundaria: "Poppins", sans-serif;
 }
@@ -44,13 +43,12 @@ body{
     font-family: var(--font-principal);
     font-size: 1rem;
 }
-.navprincipal button:visited ,
 .navprincipal button:hover ,
 .navprincipal button:active{
-    background-color:var(--cor-quintaria);
+    background-color:var(--cor-quartenaria);
 }
 .menus a:hover{
-    color: var(--cor-quintaria);
+    color: var(--cor-quartenaria);
 }
 .hero{
     background-color: var(--cor-primaria);
@@ -97,7 +95,7 @@ body{
 .hero button:visited,
 .hero button:hover,
 .hero button:active{
-    background-color: var(--cor-quintaria);
+    background-color: var(--cor-quartenaria);
 }
 .cabecalho h2{
     margin: 0;
@@ -111,6 +109,9 @@ body{
 .categorias{
     padding-top: 0.5rem;
     background-color: var(--cor-secundaria);
+}
+.card{
+     text-align: center;
 }
 .cards{
     margin: 0 auto;
@@ -143,7 +144,6 @@ body{
     background-color: var(--cor-primaria);
     display: grid;
     grid-template-columns: repeat(auto-fill , minmax(230px, 1fr));
-    gap: 1rem;
     max-width: 100%;
 }
 .candidato{
@@ -192,7 +192,7 @@ footer a{
     font-family: var(--font-secundaria);
 }
 .candidato button:hover{
-    background-color: var(--cor-quintaria);
+    background-color: var(--cor-quartenaria);
 }
 .doacoes{
     margin: 0;
@@ -255,7 +255,7 @@ footer{
     cursor: pointer;
 }
 .rodape a:hover{
-    color: var(--cor-quintaria);
+    color: var(--cor-quartenaria);
     text-decoration: underline;
 }
 .rodape h3 ,
@@ -296,7 +296,6 @@ footer{
 .navprincipal ul{
    display: grid;
    grid-template-columns: repeat(2, 1fr);
-   flex-wrap: wrap;
 }
 .navprincipal button,
 .navprincipal a{
@@ -304,18 +303,20 @@ footer{
  align-self: center;
  margin-left: 0.4rem;
 }
+.hero{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 0.5rem;
+}
+.hero button ,
+.hero a{
+    margin-bottom: 1rem;}
 .candidatos{
     padding-right:0.5em;
 }
 .doacoes h1 ,
 .doacoes h3{
     padding-right: 0.3rem;
-}
-.hero button ,
-.hero a{
-    margin-bottom: 2rem;}
-.redes a{
-    margin-top: 5rem;
 }
 .politicas a{
   display: flex;
@@ -331,10 +332,6 @@ footer{
  .redes a {
     margin-top: 5rem;
  }
- .hero{
-    flex-direction: column;
-    padding-bottom: 0.5rem;
- }
  .imgherosection img {
     object-fit: cover;
     max-width:100%;
@@ -349,7 +346,6 @@ footer{
    display: grid;
    grid-template-columns: repeat(2, 1fr);
     max-width: 100%;
-    object-fit: cover;
 }
  .card p{
    max-width: 100%;
@@ -357,11 +353,24 @@ footer{
  .cards img{
     object-fit: cover;
     max-width: 100%;
-
  }
+}
+@media (min-width: 520px) and (max-width:1280px){
+    .candidatos{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }  
 }
 @media (max-width:520px){
  .navprincipal{
-    display: grid;
+    display: flex;
+    flex-wrap: wrap;
+    padding-right: 0.7rem;
  }
+.candidatos{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+ }  
 }
